@@ -65,4 +65,4 @@ python consolidar.py          # genera el informe en salida/
 
 ---
 
-¿Tu equipo pierde horas armando informes a mano? [Sivax Intelligence](https://sivax-intelligent.netlify.app/) · [sivax.contacto@gmail.com](mailto:sivax.contacto@gmail.com)
+¿Tu equipo pierde horas armando informes a mano? [Sivax Intelligence](https://sivax.cl/) · [sivax.contacto@gmail.com](mailto:sivax.contacto@gmail.com)
